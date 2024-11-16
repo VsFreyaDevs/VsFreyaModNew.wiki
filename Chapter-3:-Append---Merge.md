@@ -20,5 +20,7 @@ If the file extension of the append file is `.csv` or `.tsv`, the rows in the sh
 
 ### Appending to XML Files
 
+If the file extension of the append file is `.xml`-
+
 ![todo](https://github.com/user-attachments/assets/8226c04c-cfe7-474f-8871-8b0a71c4e926)
 nope nothing to see here lol!
