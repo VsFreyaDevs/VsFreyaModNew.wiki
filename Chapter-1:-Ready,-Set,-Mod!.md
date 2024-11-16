@@ -58,7 +58,7 @@ A `Contributor` contains the following fields:
 
 Many of these fields are intended to be displayed in the future by an upcoming interface that will allow users to manage their mods (reordering and stuff).
 
-# Mod Load Check
+## Mod Load Check
 
 Now that you got a metadata file for your mod, you can now start the game! By the way, giving a swag tip for ya, if you run the game from the command prompt (just type `cmd.exe` on the address bar on your file browser and type `funkin` in the prompt), you can see a lotta useful debug msgs, including the ones below that tell you that your mod has successfully loaded!
 
