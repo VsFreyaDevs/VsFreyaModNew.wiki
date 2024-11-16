@@ -23,3 +23,47 @@ If the file extension of the append file is `.xml`-
 ![todo](https://github.com/user-attachments/assets/8226c04c-cfe7-474f-8871-8b0a71c4e926)
 nope nothing to see here lol!
 
+### Appending to `.JSON` Files
+
+If the file extension of the append file is `.json`, the value will be parsed and appended to the target data, without judgement lol.
+
+For example, given the source file `data/gould.json`:
+
+```json
+{
+  "numbers": [1, 2, 3],
+  "eddcrew": {
+    "edd": "green"
+  },
+  "test3": "baz"
+}
+```
+
+We can provide the file `mods/tordbot/_append/data/gould.json`:
+
+```json
+{
+  "test4": "hello",
+  "test2": {
+    "fizz": "buzz"
+  }
+}
+```
+
+And Polymod will mutate it to get this result:
+
+```jsonc
+{
+  // Unreferenced values are untouched.
+  "test1": [1, 2, 3],
+  // Included values are placed in directly, not merged!
+  "test2": {
+    "fizz": "buzz"
+  },
+  "test3": "baz",
+  // New values are simply included.
+  "test4": "hello"
+}
+```
+
+If you want something more particular, see [Merging into JSON Files](./10-02-merging-files.md#merging-into-json-files) for a more powerful and flexible approach.
