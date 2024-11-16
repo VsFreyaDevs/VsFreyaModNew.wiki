@@ -1,0 +1,24 @@
+# Chapter 3: Append + Merge
+
+There will often be times where you wanna modify the contents of an existing file. It's relatively easy for textures (`.PNG` and `.XML`) and audio (`.OGG`), however it gets more complicated when doing so with data files (`.JSON`). You often may not wanna replace the whole file, but instead just a smaller bit of it, or heck even a single value. Thankfully, Polymod provides a function for doing this.
+
+*TODO*
+
+# Appending Files
+
+Adding values to the end of a data file, yeah kinda easy, but it is dependent on the file type you want to append to.
+
+Create a new file in the `_append` folder of your mod, with a path matching the file you want to append to. For example, to append to `assets/data/introText.txt`, you would place your file at `mods/mymod/_append/data/introText.txt`
+
+### Appending to `.TXT` Files
+
+If the file extension of the append file is `.txt`, the contents of the file will be simply appended to the end of the target file.
+
+### Appending to `.CSV`/`.TSV` Files
+
+If the file extension of the append file is `.csv` or `.tsv`, the rows in the sheet will be added to the end of the target sheet.
+
+### Appending to XML Files
+
+![todo](https://github.com/user-attachments/assets/8226c04c-cfe7-474f-8871-8b0a71c4e926)
+nope nothing to see here lol!
