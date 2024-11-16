@@ -31,11 +31,13 @@ For example, given the source file `data/gould.json`:
 
 ```json
 {
-  "numbers": [1, 2, 3],
+  "youstoopid": [9, 10, 21],
   "eddcrew": {
-    "edd": "green"
+    "tord": "red",
+    "edd": "green",
+    "tom": "blue"
   },
-  "test3": "baz"
+  "whoareyou": "alphamale"
 }
 ```
 
@@ -43,27 +45,34 @@ We can provide the file `mods/tordbot/_append/data/gould.json`:
 
 ```json
 {
-  "test4": "hello",
-  "test2": {
-    "fizz": "buzz"
+  "rockyIs": "gay",
+  "eddcrew": {
+    "tord": "red",
+    "edd": "green",
+    "tom": "blue",
+    "matt": "idk"
   }
 }
 ```
 
-And Polymod will mutate it to get this result:
+And Polymod will mix it up, resulting with this:
 
 ```jsonc
 {
-  // Unreferenced values are untouched.
-  "test1": [1, 2, 3],
-  // Included values are placed in directly, not merged!
-  "test2": {
-    "fizz": "buzz"
+  // This shit not touched!
+  "youstoopid": [9, 10, 21],
+  // Included values aren't merged. Rather, they are placed in directly.
+  "eddcrew": {
+    "tord": "red",
+    "edd": "green",
+    "tom": "blue",
+    "matt": "idk"
   },
-  "test3": "baz",
-  // New values are simply included.
-  "test4": "hello"
+  // Also untouched.
+  "whoareyou": "alphamale",
+  // New values just simply get added.
+  "rockyIs": "gay"
 }
 ```
 
-If you want something more particular, see [Merging into JSON Files](./10-02-merging-files.md#merging-into-json-files) for a more powerful and flexible approach.
+If you want something more particular for ya, continue on until the "Merging into `.JSON` Files" part for a more powerful and flexible approach.
