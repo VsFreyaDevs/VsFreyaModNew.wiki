@@ -72,8 +72,7 @@ source/funkin/modding/PolymodErrorHandler.hx:79: [INFO-] LOADING MOD - Done load
 source/funkin/modding/PolymodHandler.hx:169: Mod loading complete. We loaded 5 / 5 mods.
 ```
 
-Cool, right? But so far, your mod is empty and just does nothing for now.
-Neat! But right now, your mod doesn't do anything.
+Cool, right? But so far, your mod is empty and just does nothing for now. So, let's put something there then.
 
 ## Ride the Assets Over Em'!
 
